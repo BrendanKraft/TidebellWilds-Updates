@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Tidebell Wilds · Private Alpha</title>
+  <link rel="stylesheet" href="shore.css">
+  <script src="unlock.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="invitation">
+      <header>
+        <div class="edition">
+          <svg viewBox="0 0 60 66" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+              <path d="M10 36A22 22 0 0 1 22 7m16 0a22 22 0 0 1 12 29M13 40A22 22 0 0 0 47 40" stroke-width="1"/>
+              <path d="M14 35C24 29 15 13 30 13S36 29 46 35ZM26 12Q25 5 30 5T34 12M26 39Q30 45 34 39M24 29L26 21"/>
+              <path d="M6 51Q12 47 18 51T30 51T42 51T54 51M17 57Q23 53 29 57T41 57"/>
+            </g>
+            <path fill="currentColor" d="m5 24 2 4 3 1-3 1-2 4-1-4-4-1 4-1zm50 0 2 4 3 1-3 1-2 4-1-4-4-1 4-1z"/>
+          </svg>
+          Private alpha
+        </div>
+        <h1>Tidebell <span>Wilds</span></h1>
+      </header>
+      <form id="gate" method="post" autocomplete="off">
+        <p class="intro">Join your friends on the Six Shores.</p>
+        <label for="passphrase">Invite passphrase</label>
+        <div class="field">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 10V7a5 5 0 0 1 10 0v3m-11 0h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2zm6 5v2"/>
+          </svg>
+          <input id="passphrase" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" required aria-describedby="hint status" placeholder="Enter your passphrase">
+        </div>
+        <p id="hint">Use only the phrase in your invitation. Never enter your Tidebell or GitHub password.</p>
+        <button type="submit" id="unlock" class="action">Unlock download
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+        </button>
+        <noscript>Enable JavaScript to unlock your invitation.</noscript>
+      </form>
+      <section id="inside" hidden aria-labelledby="welcome">
+        <h2 id="welcome">Welcome to the Six Shores.</h2>
+        <a class="action" id="download">Download launcher
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>
+        </a>
+        <ol>
+          <li>Open the installer on Windows x64. It's unsigned, so Windows may show a warning. Only run it if you trust the sender.</li>
+          <li>Start <strong>Tidebell Wilds Alpha</strong> to download the game (about 160 MB). The launcher checks for updates each time.</li>
+          <li>Choose <strong>Play with friends</strong>, then <strong>Open world</strong>. Sign in or create an account and select <strong>Six Shores</strong>. Press <strong>F8</strong> to invite friends.</li>
+        </ol>
+      </section>
+      <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+      <footer>
+        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path d="M1 3l7-1v7H1zm8-1 10-1v8H9zM1 10h7v8l-7-1zm8 0h10v9l-10-1z"/>
+        </svg>
+        Windows x64 <span aria-hidden="true">·</span> Automatic updates
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
