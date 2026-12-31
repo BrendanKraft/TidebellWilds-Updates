@@ -6,7 +6,8 @@ const input=document.getElementById('passphrase')
 const link=document.getElementById('download')
 const panel=document.getElementById('inside')
 async function openInvite(phrase,data){
-  if(data.length<64 || data.length>1048576)throw Error()
+  // Up to 4 MiB for the launcher plus salt, IV and authentication tag.
+  if(data.length<64 || data.length>4*1024*1024+44)throw Error()
   const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(phrase),'PBKDF2',false,['deriveKey'])
   const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:data.subarray(0,16),iterations:600000,hash:'SHA-256'},
     secret,{name:'AES-GCM',length:256},false,['decrypt'])

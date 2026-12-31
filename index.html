@@ -8,7 +8,7 @@
   <meta name="referrer" content="no-referrer">
   <title>Tidebell Wilds · Private Alpha</title>
   <link rel="stylesheet" href="shore.css">
-  <script src="unlock.js" defer></script>
+  <script src="unlock.js?launcher=1" defer></script>
 </head>
 <body>
   <main>
@@ -28,7 +28,7 @@
         <h1>Tidebell <span>Wilds</span></h1>
       </header>
       <form id="gate" method="post" autocomplete="off">
-        <p class="intro">Join your friends on the Six Shores.</p>
+        <p class="intro">Download the Windows launcher for the Six Shores.</p>
         <label for="passphrase">Invite passphrase</label>
         <div class="field">
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -48,9 +48,10 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M4 16v5h16v-5"/></svg>
         </a>
         <ol>
-          <li>Open the installer on Windows x64. It's unsigned, so Windows may show a warning. Only run it if you trust the sender.</li>
-          <li>Start <strong>Tidebell Wilds Alpha</strong> to download the game (about 160 MB). The launcher checks for updates each time.</li>
-          <li>Choose <strong>Play with friends</strong>, then <strong>Open world</strong>. Sign in or create an account and select <strong>Six Shores</strong>. Press <strong>F8</strong> to invite friends.</li>
+          <li>Open the downloaded launcher on Windows x64. It’s unsigned, so only run it if you trust the sender.</li>
+          <li>Choose <strong>Install</strong> (about 160 MB) or <strong>Update</strong> if offered, then <strong>Play</strong>.</li>
+          <li>In game v2, choose <strong>Play with friends</strong>, then <strong>Open world</strong>. Sign in and select <strong>Six Shores</strong>.</li>
+          <li>If an old shortcut opens the automatic launcher, reopen the new download. Keep your existing game and saves.</li>
         </ol>
       </section>
       <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
@@ -58,7 +59,7 @@
         <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
           <path d="M1 3l7-1v7H1zm8-1 10-1v8H9zM1 10h7v8l-7-1zm8 0h10v9l-10-1z"/>
         </svg>
-        Windows x64 <span aria-hidden="true">·</span> Automatic updates
+        Windows x64 <span aria-hidden="true">·</span> Game v2
       </footer>
     </div>
   </main>
